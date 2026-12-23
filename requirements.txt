@@ -1,0 +1,8 @@
+requests
+pandas
+pyarrow
+geopandas
+duckdb
+dagster
+dagster-webserver
+pytest
