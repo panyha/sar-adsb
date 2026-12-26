@@ -6,3 +6,7 @@ duckdb
 dagster
 dagster-webserver
 pytest
+
+rasterio
+pyproj
+matplotlib

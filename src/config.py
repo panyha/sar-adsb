@@ -19,3 +19,16 @@ NORTH_TH = (16.4, 21.3, 96.5, 102.2)
 
 GAP_SECONDS = 60       # สัญญาณหายกี่วินาทีถึงนับ
 OVERLAP_MINUTES = 30   # ดึงข้อมูลวันก่อนหน้าและวันถัดไปมาทับกี่นาที
+
+# ---------- เพิ่มสำหรับสัปดาห์ที่ 4-6 ----------
+DEM = ROOT / "data" / "dem"
+EXTRA = ROOT / "data" / "extra"
+GEOID = EXTRA / "us_nga_egm08_25.tif"
+AIRPORTS = EXTRA / "airports.csv"
+PROVINCES = EXTRA / "provinces.geojson"
+DAYS_US = ROOT / "reference" / "days_us.csv"
+DAYS_TH = ROOT / "reference" / "days_th.csv"
+MDA = GOLD / "mda"
+
+MDA_BUFFER_KM = 150    # ระยะเผื่อรอบ LKP ค่านี้เป็นค่าเสนอ ต้องตกลงก่อนดึงข้อมูล
+CELLS_PER_DEGREE = 10  # กริด 0.1 องศา = 10 ช่องต่อ 1 องศา
